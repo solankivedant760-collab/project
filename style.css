@@ -670,14 +670,15 @@ h1, h2, h3 {
 }
 
 /* ---------- Reveal animations ---------- */
-.reveal {
+/* Hidden only when JS is active; if JS is off or fails, content stays visible */
+.js .reveal {
   opacity: 0;
   transform: translateY(34px);
   transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
-.reveal.visible {
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1483,7 +1484,7 @@ a.contact-card:hover {
     transition-duration: 0.001s !important;
   }
 
-  .reveal {
+  .js .reveal {
     opacity: 1;
     transform: none;
   }

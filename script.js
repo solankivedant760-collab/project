@@ -6,6 +6,10 @@
 
 'use strict';
 
+/* Flag that JS is running so the CSS reveal animation is active.
+   If this script ever fails to run, the page still shows all content. */
+document.documentElement.classList.add('js');
+
 document.addEventListener('DOMContentLoaded', function () {
 
   /* ---------- Elements ---------- */
